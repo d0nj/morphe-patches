@@ -1,3 +1,9 @@
+## [1.7.0-dev.5](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.4...v1.7.0-dev.5) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* **niagara:** support 1.16.40 account record and keep pro flags consistent ([22ffb26](https://github.com/d0nj/morphe-patches/commit/22ffb2695728e8b188a458a28204c09facd55b5f))
+
 ## [1.7.0-dev.4](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.3...v1.7.0-dev.4) (2026-11-04)
 
 ### ✨ New Features
