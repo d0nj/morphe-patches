@@ -1,3 +1,5 @@
+# Changelog
+
 ## [1.7.0](https://github.com/d0nj/morphe-patches/compare/v1.6.0...v1.7.0) (2026-12-04)
 
 ### 🐛 Bug Fixes
@@ -143,5 +145,3 @@
 ### ✨ New Features
 
 * d0nj Patches — Niagara Launcher (unlock Pro, remove analytics), AI Audio Novel Reader (unlock premium) ([edd7c8f](https://github.com/d0nj/morphe-patches/commit/edd7c8f6e5dc16ffe72186bb322330818da15a48))
-
-# Changelog
