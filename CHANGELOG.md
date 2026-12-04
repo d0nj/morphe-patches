@@ -1,3 +1,9 @@
+## [1.7.0-dev.6](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.5...v1.7.0-dev.6) (2026-12-04)
+
+### ✨ New Features
+
+* **onlyoffice:** add custom AI provider with selectable protocol ([3557120](https://github.com/d0nj/morphe-patches/commit/3557120c672d4d3f2c2e97391fecadc498c352d1))
+
 ## [1.7.0-dev.5](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.4...v1.7.0-dev.5) (2026-12-04)
 
 ### 🐛 Bug Fixes
