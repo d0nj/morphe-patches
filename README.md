@@ -7,7 +7,7 @@ Patches for apps I use, built with [Morphe](https://morphe.software).
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.7.0-dev.7](https://github.com/d0nj/morphe-patches/releases/tag/v1.7.0-dev.7)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;10 patches total
+> **[v1.7.0-dev.8](https://github.com/d0nj/morphe-patches/releases/tag/v1.7.0-dev.8)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;10 patches total
 <details open>
 <summary>📦 ONLYOFFICE Documents&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>

@@ -1,3 +1,9 @@
+## [1.7.0-dev.8](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.7...v1.7.0-dev.8) (2026-12-09)
+
+### ✨ New Features
+
+* **niagara:** name the weather provider in the powered-by footer ([b35adfa](https://github.com/d0nj/morphe-patches/commit/b35adfa073697d44d10acbed1c6ee47ddcd37e99))
+
 ## [1.7.0-dev.7](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.6...v1.7.0-dev.7) (2026-12-09)
 
 ### 🐛 Bug Fixes
