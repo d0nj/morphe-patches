@@ -1,3 +1,13 @@
+## [1.7.0-dev.7](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.6...v1.7.0-dev.7) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **niagara:** correct swapped weather coordinates ([42d058c](https://github.com/d0nj/morphe-patches/commit/42d058c5d99ea0ba7c1c4f8898edadbf82f89498))
+
+### ✨ New Features
+
+* **niagara:** open Breezy Weather on weather strip long press ([e797a48](https://github.com/d0nj/morphe-patches/commit/e797a4897543eb097def7d7cca1588e19d7f43a5))
+
 # Changelog
 
 ## [1.7.0-dev.6](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.5...v1.7.0-dev.6) (2026-12-04)
