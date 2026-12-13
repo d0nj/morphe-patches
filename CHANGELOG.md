@@ -1,3 +1,9 @@
+## [1.8.1](https://github.com/d0nj/morphe-patches/compare/v1.8.0...v1.8.1) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* **niagara:** read weather coordinates directly and narrow the Breezy launch match ([1082327](https://github.com/d0nj/morphe-patches/commit/108232765c795182edd9a700ee7e7ba5f17bd631)), closes [#33](https://github.com/d0nj/morphe-patches/issues/33)
+
 ## [1.8.0-dev.2](https://github.com/d0nj/morphe-patches/compare/v1.8.0-dev.1...v1.8.0-dev.2) (2026-12-13)
 
 ### 🐛 Bug Fixes
