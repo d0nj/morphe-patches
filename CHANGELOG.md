@@ -1,4 +1,4 @@
-## [1.8.1-dev.1](https://github.com/d0nj/morphe-patches/compare/v1.8.0...v1.8.1-dev.1) (2026-12-13)
+## [1.8.1](https://github.com/d0nj/morphe-patches/compare/v1.8.0...v1.8.1) (2026-12-13)
 
 ### 🐛 Bug Fixes
 
