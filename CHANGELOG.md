@@ -32,8 +32,6 @@
 * **niagara:** name the weather provider in the powered-by footer ([b35adfa](https://github.com/d0nj/morphe-patches/commit/b35adfa073697d44d10acbed1c6ee47ddcd37e99))
 * **niagara:** open Breezy Weather on weather strip long press ([e797a48](https://github.com/d0nj/morphe-patches/commit/e797a4897543eb097def7d7cca1588e19d7f43a5))
 
-# Changelog
-
 ## [1.7.0-dev.8](https://github.com/d0nj/morphe-patches/compare/v1.7.0-dev.7...v1.7.0-dev.8) (2026-12-09)
 
 ### ✨ New Features
