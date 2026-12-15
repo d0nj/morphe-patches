@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-14T13:48:14",
-  "description": "## [1.8.2](https://github.com/d0nj/morphe-patches/compare/v1.8.1...v1.8.2) (2026-12-14)\n\n\n### 🐛 Bug Fixes\n\n* **niagara:** support weather coordinates in 1.16.41 ([1b5644e](https://github.com/d0nj/morphe-patches/commit/1b5644e617dcb5c9c520d529c574c358e36faefb))\n* **niagara:** support weather coordinates in 1.16.41 ([0769f71](https://github.com/d0nj/morphe-patches/commit/0769f711d728c9d2feceb243696736c6a4658eee))",
-  "download_url": "https://github.com/d0nj/morphe-patches/releases/download/v1.8.2/patches-1.8.2.mpp",
+  "created_at": "2026-12-15T16:23:43",
+  "description": "## [1.8.3](https://github.com/d0nj/morphe-patches/compare/v1.8.2...v1.8.3) (2026-12-15)\n\n\n### 🐛 Bug Fixes\n\n* **ci:** include classes.dex in release bundles ([ad1cd83](https://github.com/d0nj/morphe-patches/commit/ad1cd83bd12a55b016779e22922201042d9f0e4d))",
+  "download_url": "https://github.com/d0nj/morphe-patches/releases/download/v1.8.3/patches-1.8.3.mpp",
   "signature_download_url": "",
-  "version": "1.8.2"
+  "version": "1.8.3"
 }
